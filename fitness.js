@@ -47,16 +47,6 @@
 
 function computeFitness(paddle) {
 
-  // Reward every ball the paddle intercepts
-  var hitScore = paddle.hits * 10;
-
-  // Small bonus for being close to the ball when missing
-  // avgMissDistance is 0 (perfect) to ~230 (completely off)
-  var closeBonus = 0;
-  if (paddle.misses > 0) {
-    closeBonus = Math.max(0, 200 - paddle.avgMissDistance) * paddle.misses * 0.04;
-  }
-
-  return hitScore + closeBonus;
+  return 0;
 
 }
